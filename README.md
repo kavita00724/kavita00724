@@ -11,6 +11,15 @@ I'm a **Senior Pricing & Merchandising Analyst** based in Berlin, with 8+ years 
 
 ---
 
+## Experience at a glance
+
+- **Self-employed** | Senior Pricing Analyst | 2025 to present | Remote
+- <img src="https://www.google.com/s2/favicons?domain=wipro.com&amp;sz=64" alt="Wipro logo" width="18" height="18"> **Wipro** | Senior Analyst / Merchandise Analyst | 2021 to 2024 | Bengaluru, India (hybrid)
+- <img src="https://www.google.com/s2/favicons?domain=flipkart.com&amp;sz=64" alt="Flipkart logo" width="18" height="18"> **Flipkart** | Senior Marketing Executive | 2019 to 2021 | Bengaluru, India (on-site)
+- <img src="https://www.google.com/s2/favicons?domain=amazon.com&amp;sz=64" alt="Amazon logo" width="18" height="18"> **Amazon** | Process Associate | 2017 to 2019 | Bengaluru, India (on-site)
+
+---
+
 ## Technical Skills 🛠️
 
 ### AI Skills & Tools

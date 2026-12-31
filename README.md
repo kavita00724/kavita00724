@@ -79,7 +79,13 @@ Built pricing models for 100K+ products and used SQL to flag pricing anomalies. 
 
 ### [Competitive SKU Matcher & Price-Gap Analyzer](https://github.com/kavita00724/competitive-sku-matcher)
 
-A pricing dashboard that matches listings across two retailers, compares prices on a common basis, and flags margin risk when costs are available. For uploaded catalogs, OpenAI extracts details such as brand, variant, and pack size from listing titles. Python matches the listings and calculates unit prices, price gaps, and gross margins. The demo uses 100 public listings from Amazon Germany and Zalando Germany.
+A pricing dashboard for comparing competitor listings and checking margin risk.
+
+**Why use AI?** Retailers describe the same product in different ways and often put pack details in the title. A title comparison can miss that “2 × 325 ml” and “650 ml” contain the same volume. The app needs to recognize both the quantity and the pack configuration to compare them correctly.
+
+**How it works.** For uploaded catalogs, OpenAI Structured Outputs extract fields such as brand, variant, pack count, and size from each listing title. Pydantic validates the returned fields. Python then applies the matching rules. If the product identity agrees, it can compare those packs per 100 ml while preserving the difference between a two-pack and a single bottle. Python also calculates price gaps and gross margin when costs are available. Ambiguous candidates can be flagged for manual review.
+
+The demo uses 100 public listings from Amazon Germany and Zalando Germany. Its product details are pre-labeled, so you can try it without an API key.
 
 [Try the live demo](https://competitive-sku-matcher.streamlit.app/)
 

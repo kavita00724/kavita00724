@@ -79,15 +79,4 @@ Models built on `bigquery-public-data.thelook_ecommerce`:
 
 ---
 
-## Key Achievements 🏆
-| Metric | Impact |
-|---|---|
-| Customer Lifetime Value | +12% via cohort-driven retention strategy |
-| Revenue Growth | +8% through data-driven SEO and merchandising |
-| Data Error Rate | -20% via validation checks at Amazon |
-| Conversion Rate | +2% via A/B testing at Wipro |
-| Engagement Rate | +15% via CRM segmentation at Flipkart |
-
----
-
 ⭐️ From [kavita00724](https://github.com/kavita00724)

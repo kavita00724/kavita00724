@@ -3,6 +3,7 @@
 ## About Me 🚀
 I'm a **Senior Pricing & Merchandising Analyst** based in Berlin, with 8+ years in e-commerce across Amazon, Flipkart, Wipro, and freelance work. I use SQL, Python, and Power BI to analyze price elasticity, test promotions, and plan assortments and Open-to-Buy budgets. I'm available to start immediately and open to Pricing Analyst and Merchandising Planner roles.
 
+- 🚀 Published: [Competitive SKU Matcher](https://github.com/kavita00724/competitive-sku-matcher) - compare competitor prices and check margin risk. [Live demo](https://competitive-sku-matcher.streamlit.app/)
 - 🔭 Currently building: [dbt E-Commerce Analytics](https://github.com/kavita00724/dbt-ecommerce-analytics) — CLV, cohort retention & product revenue models on BigQuery
 - 💬 Ask me about: **SQL**, **Python**, **Power BI**, **price elasticity**, **Open-to-Buy planning**, **range planning**, **A/B testing**
 - 📫 Reach me: **kavita00724@gmail.com** | [LinkedIn](https://www.linkedin.com/in/kavita-kumari-691b90167/)
@@ -75,6 +76,12 @@ Built pricing models for 100K+ products and used SQL to flag pricing anomalies. 
 ---
 
 ## Featured Project 🔬
+
+### [Competitive SKU Matcher & Price-Gap Analyzer](https://github.com/kavita00724/competitive-sku-matcher)
+
+A pricing dashboard that matches listings across two retailers, compares prices on a common basis, and flags margin risk when costs are available. The demo uses 100 public listings from Amazon Germany and Zalando Germany.
+
+[Try the live demo](https://competitive-sku-matcher.streamlit.app/)
 
 ### [dbt-ecommerce-analytics](https://github.com/kavita00724/dbt-ecommerce-analytics)
 > dbt Core + BigQuery | Staging & Mart layers | Data tests | Source freshness

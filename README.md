@@ -1,13 +1,13 @@
 # Hi there, I'm Kavita! 👋
 
 ## About Me 🚀
-I'm a **Senior Data Analyst** with 7+ years of experience turning e-commerce and marketing data into measurable business outcomes. I've worked across Amazon, Flipkart, and Wipro — building dashboards, running A/B tests, and delivering insights that drive revenue and retention.
+I'm a **Senior Pricing & Merchandising Analyst** based in Berlin, with 8+ years in e-commerce across Amazon, Flipkart, Wipro, and freelance work. I use SQL, Python, and Power BI to analyze price elasticity, test promotions, and plan assortments and Open-to-Buy budgets. I'm available to start immediately and open to Pricing Analyst and Merchandising Planner roles.
 
 - 🔭 Currently building: [dbt E-Commerce Analytics](https://github.com/kavita00724/dbt-ecommerce-analytics) — CLV, cohort retention & product revenue models on BigQuery
-- 💬 Ask me about: **SQL**, **Python**, **Power BI**, **BigQuery**, **A/B testing**, **cohort analysis**, **GDPR compliance**
-- 📫 Reach me: **kavita00724@gmail.com** | [LinkedIn](https://linkedin.com/in/kavita-kumari)
+- 💬 Ask me about: **SQL**, **Python**, **Power BI**, **price elasticity**, **Open-to-Buy planning**, **range planning**, **A/B testing**
+- 📫 Reach me: **kavita00724@gmail.com** | [LinkedIn](https://www.linkedin.com/in/kavita-kumari-691b90167/)
 - 📍 Based in **Berlin, Germany** (Residence Permit — authorized to work | Immediate joiner)
-- 🌍 English (Fluent) | German (A1, progressing)
+- 🌍 English (Fluent) | German (A2)
 
 ---
 
@@ -36,26 +36,26 @@ I'm a **Senior Data Analyst** with 7+ years of experience turning e-commerce and
 
 ## Professional Experience 💼
 
-### 🧑‍💻 Freelance Data Analyst — Self-employed · Freelance (Aug 2025 – Present)
-- End-to-end analytics for early-stage startups: dashboards, ad-hoc analysis, automated reporting pipelines
-- Stack: BigQuery, Python, Power BI, GA4, A/B testing frameworks
+### 🧑‍💻 Senior Pricing Analyst | Self-employed, freelance (Aug 2025 to present)
+- Evaluated price changes across 15+ product categories for two e-commerce clients using SQL and Excel.
+- Increased revenue by 1.14% through targeted promotions. Used A/B tests to assess conversion and margin.
+- Built Power BI dashboards to track stock levels, days on hand, and competitor prices.
 
-### 🏢 Senior Analyst — Wipro (Nov 2021 – Sep 2024)
-- Built data models and Power BI dashboards for e-commerce trend analysis and BI
-- Cohort analysis + churn prediction → **12% CLV improvement**
-- A/B testing and SEO optimization → **8% revenue uplift**
-- GDPR-compliant PII anonymization and data masking for EU client datasets
-- Standardized KPI definitions across 3 cross-functional teams
+### 🏢 Wipro
+- **Senior Analyst** (Nov 2021 to Oct 2024)
+- **Merchandise Analyst, Wipro Ltd.** (Nov 2021 to Sep 2024)
 
-### 🛒 Senior Marketing Executive (Analytics) — Flipkart (Aug 2019 – Oct 2021)
-- SQL-based analytics and automated reporting for 10+ product categories
-- A/B and multivariate testing for promotional campaigns → optimized customer acquisition costs
-- CRM cohort segmentation → **15% engagement rate increase**
+Modeled price elasticity across 500K+ SKUs in four European markets and presented pricing recommendations to Huawei stakeholders. Used Python and SQL for competitor analysis, tested promotional fees, and used sales and stock data to recommend listing and replenishment changes.
 
-### 📦 Data Analyst — Amazon (Oct 2017 – Jun 2019)
-- Pricing analytics models for 500+ SKUs using SQL and Excel
-- Root cause analysis on bulk sales data → **20% reduction in data errors**
-- RNR Award for excellence in analytics performance 🏅
+### 🛒 Senior Marketing Executive | Flipkart (Aug 2019 to Oct 2021)
+- Managed Open-to-Buy budgets and range plans covering 200K+ SKUs. Made listing, delisting, and replenishment decisions based on sell-through and stock cover.
+- Used competitor pricing to plan markdowns and promotions. Coordinated homepage and category updates for major sales events.
+
+### 📦 Amazon
+- **Process Associate, Amazon Development Center** (Oct 2017 to Jun 2019)
+- **Process Associate, Amazon Retail India Pvt. Ltd.** (Oct 2017 to Jun 2019)
+
+Built pricing models for 100K+ products and used SQL to flag pricing anomalies. Tracked competitor price moves and demand shifts for weekly pricing reviews.
 
 ---
 

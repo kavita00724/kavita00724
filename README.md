@@ -13,6 +13,12 @@ I'm a **Senior Pricing & Merchandising Analyst** based in Berlin, with 8+ years 
 
 ## Technical Skills 🛠️
 
+### AI Skills & Tools
+
+| Claude | Codex | GitHub Copilot | Gemini |
+| :---: | :---: | :---: | :---: |
+| <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/light/claude-color.png" alt="Claude logo" width="28" height="28"> | <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/light/codex-color.png" alt="Codex logo" width="28" height="28"> | <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/githubcopilot.png"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/light/githubcopilot.png" alt="GitHub Copilot logo" width="28" height="28"></picture> | <img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/light/gemini-color.png" alt="Gemini logo" width="28" height="28"> |
+
 ### Languages & Databases
 ![SQL](https://img.shields.io/badge/SQL-Advanced-blue)
 ![Python](https://img.shields.io/badge/Python-Pandas%20%7C%20NumPy%20%7C%20Matplotlib-green)
@@ -36,22 +42,22 @@ I'm a **Senior Pricing & Merchandising Analyst** based in Berlin, with 8+ years 
 
 ## Professional Experience 💼
 
-### 🧑‍💻 Senior Pricing Analyst | Self-employed, freelance (Aug 2025 to present)
+### Senior Pricing Analyst | Self-employed, freelance (Aug 2025 to present)
 - Evaluated price changes across 15+ product categories for two e-commerce clients using SQL and Excel.
 - Increased revenue by 1.14% through targeted promotions. Used A/B tests to assess conversion and margin.
 - Built Power BI dashboards to track stock levels, days on hand, and competitor prices.
 
-### 🏢 Wipro
+### <img src="https://www.google.com/s2/favicons?domain=wipro.com&amp;sz=64" alt="Wipro logo" width="24" height="24"> Wipro
 - **Senior Analyst** (Nov 2021 to Oct 2024)
 - **Merchandise Analyst, Wipro Ltd.** (Nov 2021 to Sep 2024)
 
 Modeled price elasticity across 500K+ SKUs in four European markets and presented pricing recommendations to Huawei stakeholders. Used Python and SQL for competitor analysis, tested promotional fees, and used sales and stock data to recommend listing and replenishment changes.
 
-### 🛒 Senior Marketing Executive | Flipkart (Aug 2019 to Oct 2021)
+### <img src="https://www.google.com/s2/favicons?domain=flipkart.com&amp;sz=64" alt="Flipkart logo" width="24" height="24"> Senior Marketing Executive | Flipkart (Aug 2019 to Oct 2021)
 - Managed Open-to-Buy budgets and range plans covering 200K+ SKUs. Made listing, delisting, and replenishment decisions based on sell-through and stock cover.
 - Used competitor pricing to plan markdowns and promotions. Coordinated homepage and category updates for major sales events.
 
-### 📦 Amazon
+### <img src="https://www.google.com/s2/favicons?domain=amazon.com&amp;sz=64" alt="Amazon logo" width="24" height="24"> Amazon
 - **Process Associate, Amazon Development Center** (Oct 2017 to Jun 2019)
 - **Process Associate, Amazon Retail India Pvt. Ltd.** (Oct 2017 to Jun 2019)
 
